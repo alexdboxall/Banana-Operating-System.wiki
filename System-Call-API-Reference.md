@@ -39,73 +39,7 @@ The values a, b, c and d are arguments to the system call, and refer to register
 
 The return value is a 64 bit value is stored in edx:eax on 32 bit systems, or just eax on 64 bit systems. Note that other registers may have changed or may contain other return values, or garbage data.
 
-## System Call Numbers
-Each system call is given a number, which is passed into eax.
+## System Call
+Below are links to details about each of the system calls.
 
-The following table lists all of the system calls and their numbers.
-
-```
-0	Yield
-1	Exit
-2	Sbrk
-3	Write
-4	Read
-5	GetPID
-6	GetCwd
-7	SetCwd
-8	Open
-9	Close
-10	OpenDir
-11	ReadDir
-12	SeekDir
-13	TellDir
-14	MakeDir
-15	CloseDir
-16	Seek
-17	Tell
-18	Size
-19	Verify
-20	Wait
-21	Fork
-22	Execve
-23	Rmdir
-24	Unlink
-25	GetArgc
-26	GetArgv
-27	Realpath
-28	TTYName
-29	IsATTY
-30	USleep
-31	SizeFromFilename
-32	Spawn
-33	GetEnv
-34	AppSettings
-35	FormatDisk
-36	SetDiskVolumeLabel
-37	GetDiskVolumeLabel
-38	SetFATAttrib
-39	Panic
-40	Shutdown
-41	Pipe
-42	GetUnixTime
-43	LoadDLL
-44	SetTime
-45	Timezone
-46	Eject
-47	WSBE
-48	GetRAMData
-49	GetVGAPtr
-50	RegisterSignal
-51	Kill
-52	RegistryGetTypeFromPath
-53	RegistryReadExtent
-54	RegistryPathToExtentLookup
-55	RegistryEnterDirectory
-56	RegistryGetNext
-57	RegistryGetNameAndTypeFromExtent
-58	RegistryOpen
-59	RegistryClose
-60	Truncate
-61	SizeFromFilenameNoSymlink
-62	Symlink
-```
+ 
