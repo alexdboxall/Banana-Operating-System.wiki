@@ -41,5 +41,5 @@ The return value is a 64 bit value is stored in edx:eax on 32 bit systems, or ju
 
 ## System Call
 Below are links to details about each of the system calls.
-[Exit](Exit-(System-Call))
-[Yield](Yield-(System-Call))
+* [Exit](Exit-(System-Call))
+* [Yield](Yield-(System-Call))
